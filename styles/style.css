@@ -1,0 +1,31 @@
+.bold {
+    font-weight: 900;
+}
+
+.cur {
+    font-style: italic;
+}
+
+.font {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.circ {
+    list-style-type: disc;
+    
+}
+
+.sq {
+    list-style-type: square;
+    
+}
+
+.bg {
+    background: gray url("../images/nngu.png") no-repeat right;
+}
+
+.i {
+    list-style-type: lower-roman;
+    
+}
+
